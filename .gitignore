@@ -1,0 +1,17 @@
+# Course materials (not to be published)
+DDD_*/
+*.zip
+*.pdf
+
+# Build
+build/
+*.o
+*.out.tmp
+p1-lexer/lexer
+
+# Editor / OS
+.vscode/
+.idea/
+*.swp
+.~lock.*#
+.DS_Store
