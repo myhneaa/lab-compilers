@@ -1,0 +1,29 @@
+identifier      - e12
+string constant - "*////////*"
+operator        - *
+operator        - /
+string constant - "/*lkjlkj'e'"
+string constant - "/*"
+operator        - *
+operator        - /
+string constant - "
+
+
+
+/ * */
+void main(int argc,char *argv[]){
+"
+float constant  - 12e-25
+string constant - " if((e12.f+++=12e-3<<=12.3e-12+*ab12.ef)&&qwe.f.e/ *f+++++g){;}'0'
+;f();
+
+"
+identifier      - ana
+identifier      - are
+identifier      - mere
+string constant - "
+
+return 0;
+}"
+identifier      - as
+lexical error: unterminated string at line 25, column 5 (position 285 in the file)

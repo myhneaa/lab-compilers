@@ -1,0 +1,111 @@
+identifier      - xe
+separator       - ,
+float constant  - 12.34e-25
+string constant - " ;;kjk 'a'"
+char constant   - '"'
+operator        - *
+operator        - /
+keyword         - int
+identifier      - main
+separator       - (
+keyword         - int
+identifier      - argc
+separator       - ,
+keyword         - char
+operator        - *
+identifier      - argv
+separator       - [
+separator       - ]
+separator       - )
+separator       - {
+keyword         - int
+identifier      - var1
+separator       - ,
+identifier      - e
+separator       - [
+int constant    - 100
+separator       - ]
+separator       - [
+int constant    - 20
+separator       - ]
+separator       - ;
+keyword         - if
+separator       - (
+separator       - (
+identifier      - e25
+operator        - ++
+operator        - +=
+operator        - ++
+identifier      - e
+operator        - -
+int constant    - 2
+operator        - &&
+int constant    - 12
+identifier      - te25
+operator        - *
+operator        - *=
+identifier      - e
+operator        - >>=
+int constant    - 5
+separator       - )
+operator        - +
+identifier      - e25
+operator        - .
+identifier      - f12
+operator        - .
+identifier      - e
+operator        - --
+separator       - )
+separator       - {
+separator       - ;
+separator       - ;
+separator       - ;
+separator       - }
+float constant  - 12.34
+operator        - -
+identifier      - e
+operator        - +
+identifier      - ee
+operator        - .
+identifier      - f
+separator       - ;
+keyword         - double
+identifier      - var2
+separator       - ;
+int constant    - 12
+identifier      - et
+keyword         - char
+identifier      - s
+separator       - [
+int constant    - 10
+separator       - ]
+separator       - ;
+operator        - +
+identifier      - var1
+operator        - =
+int constant    - 0x1a0d
+separator       - ;
+identifier      - var2
+operator        - =
+float constant  - 3.141592
+separator       - ;
+identifier      - strcpy
+separator       - (
+identifier      - s
+separator       - ,
+string constant - "caractere"
+separator       - )
+separator       - ;
+keyword         - if
+separator       - (
+identifier      - var1
+operator        - ==
+int constant    - 0
+separator       - )
+keyword         - return
+int constant    - 1
+separator       - ;
+keyword         - return
+int constant    - 0
+separator       - ;
+separator       - }

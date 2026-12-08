@@ -1,0 +1,52 @@
+keyword         - int
+identifier      - a
+separator       - ;
+operator        - *
+identifier      - dgbdb
+operator        - *
+string constant - "/*kjh*/"
+string constant - "/*"
+identifier      - kjh
+string constant - "'\"'"
+keyword         - int
+identifier      - main
+separator       - (
+separator       - )
+separator       - {
+keyword         - if
+separator       - (
+separator       - (
+float constant  - 12e3
+operator        - -
+identifier      - e12
+operator        - +
+int constant    - 3
+operator        - ==
+float constant  - 10.5e+2
+identifier      - e12
+operator        - .
+identifier      - e5
+operator        - <<=
+identifier      - e
+operator        - *
+operator        - /
+identifier      - e12
+operator        - .
+identifier      - eef
+separator       - )
+operator        - ++
+identifier      - a
+operator        - ++
+operator        - +
+identifier      - e
+operator        - +
+int constant    - 5
+identifier      - ef
+operator        - --
+operator        - .
+identifier      - ef
+separator       - )
+separator       - }
+string constant - " kjhg kjh kj h/*
+
+*/"

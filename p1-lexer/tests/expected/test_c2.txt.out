@@ -1,0 +1,56 @@
+keyword         - int
+identifier      - e25
+separator       - ;
+separator       - ;
+string constant - "  /*ah'h'*/"
+char constant   - '"'
+string constant - "'"
+char constant   - '('
+keyword         - void
+identifier      - main
+separator       - (
+separator       - )
+separator       - {
+separator       - }
+separator       - {
+keyword         - if
+separator       - (
+separator       - (
+identifier      - a
+operator        - ++
+operator        - +
+float constant  - 12e3
+operator        - ==
+identifier      - e12
+operator        - .
+identifier      - e
+operator        - +
+int constant    - 12
+separator       - )
+operator        - *
+operator        - /
+identifier      - e20
+operator        - ++
+operator        - +=
+operator        - ++
+float constant  - 20e-3
+operator        - <<=
+int constant    - 1
+separator       - )
+identifier      - a
+operator        - *
+operator        - *
+identifier      - p
+operator        - *
+operator        - /
+operator        - ++
+identifier      - e
+operator        - +
+int constant    - 3
+separator       - ;
+keyword         - return
+int constant    - 0
+separator       - ;
+string constant - "jkhkjk      \""
+identifier      - lkjlkjlkjkl
+lexical error: unterminated string at line 16, column 1 (position 253 in the file)
