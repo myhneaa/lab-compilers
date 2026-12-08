@@ -37,8 +37,6 @@ struct Token {
     //  - errors        -> offset in the file (0-based) of the offending character
     int value;
 
-    int value;
-
     // Where the token starts in the source file (1-based), for readable messages
     int line;
     int column;    
