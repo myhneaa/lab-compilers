@@ -1,0 +1,2 @@
+# immediate left recursion
+S -> S a | S b | c | d

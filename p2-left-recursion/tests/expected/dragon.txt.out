@@ -1,0 +1,8 @@
+Initial grammar:
+S -> A a | b
+A -> A c | S d | e
+
+Without left recursion:
+S -> A a | b
+A -> b d | e | b d A' | e A'
+A' -> c | a d | c A' | a d A'

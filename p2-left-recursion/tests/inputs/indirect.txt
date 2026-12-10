@@ -1,0 +1,3 @@
+# indirect left recursion: A => B a => A c A
+A -> B a | b
+B -> A c | d

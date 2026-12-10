@@ -1,0 +1,7 @@
+Initial grammar:
+A -> a B | b
+B -> c
+
+Without left recursion:
+A -> a B | b
+B -> c

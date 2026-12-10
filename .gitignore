@@ -8,6 +8,7 @@ build/
 *.o
 *.out.tmp
 p1-lexer/lexer
+p2-left-recursion/leftrec
 
 # Editor / OS
 .vscode/

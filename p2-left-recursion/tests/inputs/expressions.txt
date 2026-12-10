@@ -1,0 +1,4 @@
+#arithmetic expressions
+E -> E + T | ( E ) | a
+T -> T * F | a
+F -> ( E ) | a

@@ -1,0 +1,11 @@
+Initial grammar:
+E -> E + T | ( E ) | a
+T -> T * F | a
+F -> ( E ) | a
+
+Without left recursion:
+E -> ( E ) | a | ( E ) E' | a E'
+E' -> + T | + T E'
+T -> a | a T'
+T' -> * F | * F T'
+F -> ( E ) | a
